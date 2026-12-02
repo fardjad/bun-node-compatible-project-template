@@ -1,6 +1,6 @@
 {
   "name": "changeme",
-  "version": "0.0.70",
+  "version": "0.0.71",
   "description": "TODO: describe package",
   "type": "module",
   "license": "MIT",
@@ -55,7 +55,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@dprint/markdown": "^0.29.0",
     "@types/bun": "1.4.5",
     "dprint": "^0.65.0",
