@@ -1,6 +1,6 @@
 {
   "name": "changeme",
-  "version": "0.0.73",
+  "version": "0.0.74",
   "description": "TODO: describe package",
   "type": "module",
   "license": "MIT",
@@ -58,7 +58,7 @@
     "@biomejs/biome": "^2.6.9",
     "@dprint/markdown": "^0.29.1",
     "@types/bun": "1.4.5",
-    "dprint": "^0.66.0",
+    "dprint": "^0.66.1",
     "dprint-plugin-yaml": "^0.6.0",
     "typescript": "7.0.2"
   }
